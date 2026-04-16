@@ -1,0 +1,24 @@
+# Environments
+.env
+venv/
+env/
+.venv/
+
+# Python caching and artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Data / Databases
+ml-32m/*
+
+neo4j/data/
+neo4j/logs/
+neo4j/import/
+neo4j/plugins/
+
+# OS/IDE
+.vscode/
+.DS_Store
+Thumbs.db
